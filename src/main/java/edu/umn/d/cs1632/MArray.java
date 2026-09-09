@@ -3,6 +3,7 @@ package edu.umn.d.cs1632;
 import com.opencsv.CSVReader;
 
 import java.io.FileReader;
+import java.util.ArrayList;
 import java.util.List;
 
 class MArray {
