@@ -20,4 +20,8 @@ public class IntValue extends Value {
         return String.valueOf(intValue);
     }
 
+    @Override
+    String getType() {
+        return "Int";
+    }
 }

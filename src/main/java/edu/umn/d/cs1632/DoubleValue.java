@@ -18,4 +18,9 @@ public class DoubleValue extends Value{
     public String toString(){
         return String.valueOf(doubleValue);
     }
+
+    @Override
+    String getType() {
+        return "Value";
+    }
 }

@@ -1,5 +1,5 @@
 package edu.umn.d.cs1632;
 
 public abstract class Value {
-   // abstract Value getType();
+    abstract String getType();
 }

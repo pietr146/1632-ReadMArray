@@ -18,4 +18,9 @@ public class StringValue extends Value{
     public String toString(){
         return stringValue;
     }
+
+    @Override
+    String getType() {
+        return "String";
+    }
 }
