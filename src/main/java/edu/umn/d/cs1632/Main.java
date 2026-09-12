@@ -1,7 +1,6 @@
 package edu.umn.d.cs1632;
 
-import static edu.umn.d.cs1632.Direction.H;
-import static edu.umn.d.cs1632.Direction.V;
+import static edu.umn.d.cs1632.Direction.*;
 
 public class Main {
     public static void main(String[] args) {
@@ -11,6 +10,14 @@ public class Main {
         mArray.Query(V, 2,2,4);
         mArray.Query(V, 2,2,3);
         mArray.Query(H, 0,1,6);
+        mArray.Query(M);
+        mArray.Query(3,4,0,1);
+
+        mArray.Query(Q);
+
+
+
+
 
 
 
